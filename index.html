@@ -3093,29 +3093,86 @@
           };
 
           const airportMap = {
-            RCTP: { zh: '台北桃園國際機場', en: 'Taipei Taoyuan International Airport' },
+            // Taiwan
+            RCTP: { zh: '台灣桃園國際機場', en: 'Taiwan Taoyuan International Airport' },
             RCSS: { zh: '台北松山機場', en: 'Taipei Songshan Airport' },
+            RCKH: { zh: '高雄國際機場', en: 'Kaohsiung International Airport' },
+            RCMQ: { zh: '台中國際機場', en: 'Taichung International Airport' },
+            // Japan
             RJAA: { zh: '東京成田國際機場', en: 'Tokyo Narita International Airport' },
             RJTT: { zh: '東京羽田機場', en: 'Tokyo Haneda Airport' },
-            RJBB: { zh: '大阪關西國際機場', en: 'Osaka Kansai International Airport' },
+            RJBB: { zh: '關西國際機場', en: 'Kansai International Airport' },
+            RJFF: { zh: '福岡機場', en: 'Fukuoka Airport' },
+            RJCC: { zh: '新千歲機場', en: 'New Chitose Airport' },
+            RJSS: { zh: '仙台機場', en: 'Sendai Airport' },
+            RJSA: { zh: '青森機場', en: 'Aomori Airport' },
+            RJNK: { zh: '小松機場', en: 'Komatsu Airport' },
+            RJOM: { zh: '松山機場', en: 'Matsuyama Airport' },
+            ROAH: { zh: '那霸機場', en: 'Naha Airport' },
+            RJBE: { zh: '神戶機場', en: 'Kobe Airport' },
+            // Korea
+            RKSI: { zh: '仁川國際機場', en: 'Incheon International Airport' },
+            RKSS: { zh: '金浦國際機場', en: 'Gimpo International Airport' },
+            RKPK: { zh: '金海國際機場', en: 'Gimhae International Airport' },
+            // Hong Kong / Macau / Mainland China
             VHHH: { zh: '香港國際機場', en: 'Hong Kong International Airport' },
-            RKSI: { zh: '首爾仁川國際機場', en: 'Seoul Incheon International Airport' },
-            ZSPD: { zh: '上海浦東國際機場', en: 'Shanghai Pudong International Airport' },
+            VMMC: { zh: '澳門國際機場', en: 'Macau International Airport' },
             ZBAA: { zh: '北京首都國際機場', en: 'Beijing Capital International Airport' },
-            VTBS: { zh: '曼谷蘇凡納布國際機場', en: 'Bangkok Suvarnabhumi Airport' },
+            ZSPD: { zh: '上海浦東國際機場', en: 'Shanghai Pudong International Airport' },
+            ZSSS: { zh: '上海虹橋國際機場', en: 'Shanghai Hongqiao International Airport' },
+            ZUUU: { zh: '成都雙流國際機場', en: 'Chengdu Shuangliu International Airport' },
+            ZUTF: { zh: '成都天府國際機場', en: 'Chengdu Tianfu International Airport' },
+            ZUCK: { zh: '重慶江北國際機場', en: 'Chongqing Jiangbei International Airport' },
+            ZGGG: { zh: '廣州白雲國際機場', en: 'Guangzhou Baiyun International Airport' },
+            ZSHC: { zh: '杭州蕭山國際機場', en: 'Hangzhou Xiaoshan International Airport' },
+            ZLXY: { zh: '西安咸陽國際機場', en: "Xi'an Xianyang International Airport" },
+            ZGKL: { zh: '桂林兩江國際機場', en: 'Guilin Liangjiang International Airport' },
+            ZSNB: { zh: '寧波櫟社國際機場', en: 'Ningbo Lishe International Airport' },
+            ZSJN: { zh: '濟南遙牆國際機場', en: 'Jinan Yaoqiang International Airport' },
+            ZBTJ: { zh: '天津濱海國際機場', en: 'Tianjin Binhai International Airport' },
+            ZGSZ: { zh: '深圳寶安國際機場', en: 'Shenzhen Bao’an International Airport' },
+            ZSAM: { zh: '廈門高崎國際機場', en: 'Xiamen Gaoqi International Airport' },
+            ZHCC: { zh: '鄭州新鄭國際機場', en: 'Zhengzhou Xinzheng International Airport' },
+            // Southeast / South Asia
+            VTBS: { zh: '蘇凡納布國際機場', en: 'Suvarnabhumi Airport' },
+            VTCC: { zh: '清邁國際機場', en: 'Chiang Mai International Airport' },
             WSSS: { zh: '新加坡樟宜機場', en: 'Singapore Changi Airport' },
+            WMKK: { zh: '吉隆坡國際機場', en: 'Kuala Lumpur International Airport' },
+            WMSA: { zh: '梳邦機場', en: 'Sultan Abdul Aziz Shah Airport' },
+            WMKP: { zh: '檳城國際機場', en: 'Penang International Airport' },
+            WADD: { zh: '峇里島伍拉·賴國際機場', en: 'I Gusti Ngurah Rai International Airport' },
+            WIII: { zh: '雅加達蘇加諾－哈達國際機場', en: 'Soekarno-Hatta International Airport' },
+            VVNB: { zh: '河內內排國際機場', en: 'Noi Bai International Airport' },
+            VVDN: { zh: '峴港國際機場', en: 'Da Nang International Airport' },
+            VVTS: { zh: '胡志明市新山一國際機場', en: 'Tan Son Nhat International Airport' },
+            RPLL: { zh: '馬尼拉尼諾伊·艾奎諾國際機場', en: 'Ninoy Aquino International Airport' },
+            RPVM: { zh: '宿霧麥克坦－宿霧國際機場', en: 'Mactan-Cebu International Airport' },
+            RPLC: { zh: '克拉克國際機場', en: 'Clark International Airport' },
+            VDPP: { zh: '金邊國際機場', en: 'Phnom Penh International Airport' },
+            VDTI: { zh: '德崇國際機場', en: 'Techo International Airport' },
+            VIDP: { zh: '英迪拉·甘地國際機場', en: 'Indira Gandhi International Airport' },
+            // North America
+            PANC: { zh: '泰德·史蒂文斯安克拉治國際機場', en: 'Ted Stevens Anchorage International Airport' },
+            KATL: { zh: '哈茲菲爾德－傑克森亞特蘭大國際機場', en: 'Hartsfield-Jackson Atlanta International Airport' },
+            KDFW: { zh: '達拉斯－沃斯堡國際機場', en: 'Dallas Fort Worth International Airport' },
             KLAX: { zh: '洛杉磯國際機場', en: 'Los Angeles International Airport' },
-            KSFO: { zh: '舊金山國際機場', en: 'San Francisco International Airport' },
-            KSEA: { zh: '西雅圖塔科馬國際機場', en: 'Seattle Tacoma International Airport' },
+            KJFK: { zh: '約翰·甘迺迪國際機場', en: 'John F. Kennedy International Airport' },
             KORD: { zh: '芝加哥歐海爾國際機場', en: "Chicago O'Hare International Airport" },
-            KJFK: { zh: '紐約甘迺迪國際機場', en: 'New York John F. Kennedy International Airport' },
+            KSEA: { zh: '西雅圖－塔科馬國際機場', en: 'Seattle-Tacoma International Airport' },
+            KSFO: { zh: '舊金山國際機場', en: 'San Francisco International Airport' },
+            CYVR: { zh: '溫哥華國際機場', en: 'Vancouver International Airport' },
+            CYYZ: { zh: '多倫多皮爾遜國際機場', en: 'Toronto Pearson International Airport' },
+            KIAH: { zh: '喬治·布希洲際機場', en: 'George Bush Intercontinental Airport' },
+            KIAD: { zh: '華盛頓杜勒斯國際機場', en: 'Washington Dulles International Airport' },
+            // Europe / Oceania
             EGLL: { zh: '倫敦希斯洛機場', en: 'London Heathrow Airport' },
             LFPG: { zh: '巴黎戴高樂機場', en: 'Paris Charles de Gaulle Airport' },
-            EHAM: { zh: '阿姆斯特丹史基浦機場', en: 'Amsterdam Schiphol Airport' },
+            EHAM: { zh: '阿姆斯特丹史基浦機場', en: 'Amsterdam Airport Schiphol' },
             LOWW: { zh: '維也納國際機場', en: 'Vienna International Airport' },
-            LIMC: { zh: '米蘭馬爾彭薩機場', en: 'Milan Malpensa Airport' }
+            LIMC: { zh: '米蘭馬爾彭薩機場', en: 'Milan Malpensa Airport' },
+            EDDM: { zh: '慕尼黑機場', en: 'Munich Airport' },
+            YBBN: { zh: '布里斯本機場', en: 'Brisbane Airport' }
           };
-
           const airportName = (icao, lang) => {
             if (!icao || icao === 'N/A') return '____';
             const item = airportMap[String(icao).toUpperCase()];
@@ -3305,8 +3362,18 @@
             WELCOME: {
               label: 'Welcome',
               note: '',
-              en: `Dear passengers, good morning / afternoon / evening, this is your first officer speaking from the flight deck. On behalf of the captain and all the crew, welcome aboard EVA Air flight BR ${info.flightNo}, departing from ${info.depEn} to ${info.arrEn}.\n\nWe should be ready for departure in a few minutes. Our flight time today is ${info.flightTime.en}, with an initial cruising altitude of ${info.altitude} feet.\n\nThe enroute weather seems fine; however, we may fly through some turbulent areas. If you see the fasten seatbelt sign being turned on, for your safety, please remain seated and fasten your seatbelt.\n\nNow please make yourself comfortable and enjoy the flight with us. Once again, welcome aboard.`,
-              zh: `各位貴賓早安 / 午安 / 晚安，謹代表機長與全體組員歡迎您搭乘長榮航空 BR ${info.flightNo} 號班機，由 ${info.depZh} 飛往 ${info.arrZh}。\n\n本次飛行時間預計為 ${info.flightTime.zh}，計畫巡航高度為 ${info.altitude} 英呎。沿途天氣大致穩定，但仍可能穿越不穩定氣流區。航程中當繫緊安全帶指示燈號亮起時，請您留在座位上並繫緊安全帶。\n\n本班機的地面作業將在幾分鐘後完成，並開始後推啟程。在此先預祝各位貴賓有個愉快的飛行旅程，謝謝。`
+              en: `Dear passengers, good morning / afternoon / evening, this is your captain speaking from the flight deck. On behalf of all the crew, welcome aboard EVA Air flight BR ${info.flightNo}, departing from ${info.depEn} to ${info.arrEn}.
+
+We should be ready for departure in a few minutes. Our flight time today is ${info.flightTime.en}, with an initial cruising altitude of ${info.altitude} feet.
+
+The enroute weather seems fine; however, we may fly through some turbulent areas. If you see the fasten seatbelt sign being turned on, for your safety, please remain seated and fasten your seatbelt.
+
+Now please make yourself comfortable and enjoy the flight with us. Once again, welcome aboard.`,
+              zh: `各位貴賓早安 / 午安 / 晚安，謹代表全體組員歡迎您搭乘長榮航空 BR ${info.flightNo} 號班機，由 ${info.depZh} 飛往 ${info.arrZh}。
+
+本次飛行時間預計為 ${info.flightTime.zh}，計畫巡航高度 ${info.altitude} 英呎。沿途天氣大致穩定，但仍可能穿越不穩定氣流區。航程中當繫緊安全帶指示燈號亮起時，請您留在座位上並繫緊安全帶。
+
+本班機的地面作業將在幾分鐘後完成，並開始後推。在此先預祝各位貴賓有個愉快的飛行旅程，謝謝。`
             },
             GROUND_DELAY: {
               label: 'Ground Delay',
@@ -3337,10 +3404,132 @@
               note: 'Use when diversion has been decided.',
               en: `Dear passengers, this is captain speaking. Unfortunately the weather at [destination] airport is not very good and we are unable to land there at the moment. We shall divert to [alternate] airport where the weather is better and we can wait for the weather at [destination] airport to improve.`,
               zh: `各位貴賓，這裡是機長廣播。目的地機場天氣低於降落標準，目前無法降落。我們將轉降至[備降機場]，等待目的地機場天氣改善。`
+            },
+            CROSS_BLEED: {
+              label: 'Cross-Bleed Start',
+              note: '交叉引氣啟動',
+              en: `Dear passengers, this is Captain speaking.
+
+The equipment normally used to start the aircraft engines is currently unserviceable.
+
+As a result, we will be using an alternative procedure to start one of the engines while the aircraft is still at the gate.
+
+After pushback, we will use the power from the operating engine to start the remaining engine.
+
+During this procedure, you may notice louder engine noise than usual. There may also be brief interruptions to the electrical power, which could cause the cabin lights to go out temporarily.
+
+This is a planned procedure. Thank you for your understanding.`,
+              zh: `各位旅客您好，這是機長報告。
+
+目前原本用來啟動飛機發動機的設備無法正常使用。
+
+因此，我們將採用替代程序，在飛機仍停靠登機門時先啟動其中一具發動機。
+
+待飛機推出後，再利用已啟動發動機所提供的動力，啟動其餘發動機。
+
+作業過程中，您可能會聽到比平常更大的發動機聲響，也可能因短暫的電力中斷，造成機艙燈光暫時熄滅。
+
+這是預先規劃的正常作業程序，感謝各位的理解。`
+            },
+            HOLDING: {
+              label: 'Holding',
+              note: '空中等待',
+              en: `Dear passengers, this is Captain speaking.
+
+Due to air traffic congestion / weather conditions at ${info.arrEn}, we have been asked to enter a holding pattern while waiting for clearance to continue our approach.
+
+We currently expect this delay to last approximately XX minutes.
+
+I will keep you updated as soon as we have further information.
+
+Thank you for your patience and understanding.`,
+              zh: `各位旅客您好，這是機長報告。
+
+由於 ${info.arrZh} 目前航班流量較大／天候因素，我們依照航管指示進入空中等待，待取得許可後再繼續進場。
+
+目前預計等待時間約為 XX 分鐘。
+
+如有進一步消息，我會盡快向各位報告。感謝各位的耐心與理解。`
+            },
+            TECHNICAL_ISSUE: {
+              label: 'Technical Issue',
+              note: '技術問題',
+              en: `Dear passengers, this is Captain speaking.
+
+You may have noticed a loud noise / a brief interruption / an unusual occurrence a short while ago.
+
+This was caused by a technical issue, which is now under control.
+
+Our flight crew is monitoring the situation closely, and we will keep you informed if there are any further developments.
+
+Thank you for your understanding.`,
+              zh: `各位旅客您好，這是機長報告。
+
+稍早您可能注意到較大的聲響／短暫中斷／異常現象。
+
+這是由於一項技術問題所造成，目前狀況已經受到控制。
+
+我們的飛行組員正持續密切監控飛機狀況，如有進一步發展，會再向各位報告。感謝各位的理解。`
+            },
+            CABIN_SMOKE: {
+              label: 'Cabin Smoke',
+              note: '客艙煙霧',
+              en: `Dear passengers, this is Captain speaking.
+
+You may have noticed some smoke in the cabin.
+
+Our cabin crew is checking the situation and taking the necessary actions.
+
+As a precaution, we will be landing at Airport in approximately XX minutes.
+
+Please remain calm and follow the instructions of our cabin crew.
+
+We will provide you with further information when available.
+
+Thank you for your cooperation.`,
+              zh: `各位旅客您好，這是機長報告。
+
+您可能已經注意到客艙內有些煙霧。
+
+目前客艙組員正確認現場狀況，並執行必要的處置。
+
+基於預防性考量，我們將於約 XX 分鐘後在機場降落。
+
+請各位保持冷靜，並遵從客艙組員的指示。
+
+如有進一步消息，我們會再向各位說明。感謝各位的配合。`
+            },
+            PRECAUTIONARY_LANDING: {
+              label: 'Precautionary Landing',
+              note: '預防性降落',
+              en: `Dear passengers, this is Captain speaking.
+
+We have identified a technical issue that requires further attention.
+
+As a precaution, we have decided to land at Airport rather than continue to our original destination.
+
+We currently estimate that we will land in approximately XX minutes.
+
+The aircraft is being operated in accordance with the appropriate procedures, and our crew will provide further instructions as necessary.
+
+Please follow the instructions of our cabin crew.
+
+Thank you for your understanding.`,
+              zh: `各位旅客您好，這是機長報告。
+
+我們發現一項需要進一步確認及處理的技術問題。
+
+基於預防性考量，我們決定改在機場降落，而不繼續前往原定目的地。
+
+目前預計約 XX 分鐘後降落。
+
+我們正依照適當程序操作，客艙組員也會視需要向各位提供進一步指示。
+
+請各位遵從客艙組員的指示。感謝各位的理解。`
             }
           };
 
-          const paOrder = ['WELCOME', 'GROUND_DELAY', 'DESCENT', 'DEICE', 'MISSED', 'DIVERSION'];
+          const paOrder = ['WELCOME', 'GROUND_DELAY', 'DESCENT', 'DEICE', 'MISSED', 'DIVERSION', 'CROSS_BLEED', 'HOLDING', 'TECHNICAL_ISSUE', 'CABIN_SMOKE', 'PRECAUTIONARY_LANDING'];
           const current = paTemplates[activePa] || paTemplates.WELCOME;
           const currentEn = editedPA[activePa]?.en ?? current.en;
           const currentZh = editedPA[activePa]?.zh ?? current.zh;
@@ -3402,9 +3591,7 @@
                     <h2 className="text-xl font-black flex items-center gap-2"><Mic className="w-5 h-5 text-blue-400" /> PA 廣播稿</h2>
 
                   </div>
-                  <button onClick={copyCurrent} className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-black text-sm shadow-sm active:scale-95 transition flex items-center justify-center gap-2">
-                    <Clipboard className="w-4 h-4" /> {copiedKey === activePa ? '已複製' : '複製目前稿'}
-                  </button>
+
                 </div>
 
                 <div className="p-4 bg-slate-950 border-b border-slate-800">
@@ -3422,9 +3609,14 @@
                 </div>
 
                 <div className="p-5 sm:p-6 bg-slate-50 space-y-5">
-                  <div className="bg-white border border-slate-200 rounded-xl p-2.5 shadow-sm">
-                    <div className="text-lg font-black text-slate-800 mb-1">{current.label}</div>
-                    {current.note && <div className="text-slate-500 italic font-semibold leading-relaxed break-words">{current.note}</div>}
+                  <div className="bg-white border border-slate-200 rounded-xl p-2.5 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="text-lg font-black text-slate-800 mb-1">{current.label}</div>
+                      {current.note && <div className="text-slate-500 italic font-semibold leading-relaxed break-words">{current.note}</div>}
+                    </div>
+                    <button onClick={copyCurrent} className="shrink-0 self-start sm:self-center px-3 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-black text-sm shadow-sm active:scale-95 transition flex items-center justify-center gap-2">
+                      <Clipboard className="w-4 h-4" /> {copiedKey === activePa ? '已複製' : '複製目前稿'}
+                    </button>
                   </div>
 
                   {activePa === 'GROUND_DELAY' && (
